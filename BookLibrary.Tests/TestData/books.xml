@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<books>
+	<book>
+		<title>The Little Mermaid</title>
+		<author>Hans Christian Andersen</author>
+		<pages>56</pages>
+	</book>
+	<book>
+		<title>The Ugly Duckling</title>
+		<author>Hans Christian Andersen</author>
+		<pages>64</pages>
+	</book>
+	<book>
+		<title>It</title>
+		<author>Stephen King</author>
+		<pages>1138</pages>
+	</book>
+	<book>
+		<title>The Shining</title>
+		<author>Stephen King</author>
+		<pages>447</pages>
+	</book>
+	<book>
+		<title>1984</title>
+		<author>George Orwell</author>
+		<pages>328</pages>
+	</book>
+</books>
